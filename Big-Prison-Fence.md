@@ -1,9 +1,9 @@
-This example demonstrates how to use DPF to capture the flag of the Vancouver BSides CTF 2015 'Big Prison Fence' challenge.
+This example demonstrates how to use *pwnypack* to capture the flag of the Vancouver BSides CTF 2015 'Big Prison Fence' challenge.
 
 ```python
 #! /usr/bin/env python
 
-from dpf import *
+from pwny import *
 target.arch = Architecture.x86
 
 
