@@ -1,4 +1,4 @@
-This example demonstrates how to use DPF to capture the flag of the Vancouver BSides CTF 2015 'Big Prison Fence challenge.
+This example demonstrates how to use DPF to capture the flag of the Vancouver BSides CTF 2015 'Big Prison Fence' challenge.
 
 ```python
 #! /usr/bin/env python
