@@ -1,1 +1,1 @@
-Welcome to the dpf wiki!
+Welcome to the pwnypack wiki!
