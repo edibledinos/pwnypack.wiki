@@ -47,9 +47,8 @@ def leak_byte(offset):
     return chr(v)
 
 
-flag = ''
+flag = c = ''
 o = len(flag)
-c = ''
 while c != '\0':
     flag += c
     c = leak_byte(o)
