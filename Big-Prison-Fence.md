@@ -49,11 +49,11 @@ def leak_byte(offset):
 
 flag = ''
 o = len(flag)
-while True:
+c = ''
+while c != '\0':
+    flag += c
     c = leak_byte(o)
-    if c == '\0':
-        break
-    flag, o = flag + c, o + 1
+    o += 1
 
 print 'Here is the flag:', flag
 ```
